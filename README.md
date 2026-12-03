@@ -1,3 +1,11 @@
+<!-- L3373D_R14_PRO_NOTICE_START -->
+> [!IMPORTANT]
+> ### LΞΞ7ΞÐ™ R14 PRO (`1.33.007.77*_testphase-001[ALPHA]` · Full Release Jan 2027: `1.33.007.77*`) — WICHTIGES CFG- & TOOL-UPDATE
+> Es steht eine **neue offizielle LΞΞ7ΞÐ™ R14 PRO Konfiguration & Engine (`cfg/valve.rc` + `cfg/leeted/core/00..09`, 85 UTF-8 no-BOM Dateien, `<64 KB` Cbuf-Safe, `100% //#info`)** bereit! Bitte auf den aktuellen Hauptstand updaten:
+> - **Neues Haupt-Repository (CFG & Optimizer):** [`7IKED/LEETED-R14-PRO`](https://github.com/7IKED/LEETED-R14-PRO)
+> - **Live Web-Terminal & Taktik-Board:** [`7IKED/LEETERM-WEB-TM`](https://github.com/7IKED/LEETERM-WEB-TM) · [GitHub Pages](https://7iked.github.io/LEETERM-WEB-TM/)
+> - **Brand & Telemetry Suite:** [`7IKED/LEETED-BRAND-SUITE`](https://github.com/7IKED/LEETED-BRAND-SUITE)
+<!-- L3373D_R14_PRO_NOTICE_END -->
 # LEETED™ 1337 — Gaming, CS2, Netcode & GPU Conversations Archive
 
 <p align="center">
